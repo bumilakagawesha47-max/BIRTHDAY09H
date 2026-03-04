@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="si">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600&family=Outfit:wght@300;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-wrap"></div>
+    <div class="background-wrap-2"></div>
+    <div class="background-wrap-3"></div>
+    <div class="heart-container" id="hearts"></div>
+
+    <div class="container" id="loginPage">
+        <div class="glass-card">
+            <div class="profile-img-container">
+                <img src="assets/fg.jpg" alt="Profile" class="profile-img">
+            </div>
+            <h1>Happy Birthday Menika! 🎉</h1>
+            <p>Please enter the secret password...</p>
+
+            <div class="input-group">
+                <input type="password" id="passwordInput" placeholder="Enter password" autocomplete="off">
+                <button id="submitBtn">Unlock 🔓</button>
+            </div>
+
+            <p id="errorMessage" class="error-msg"></p>
+            <p id="attemptsLeft" class="attempts-msg">Attempts left: 5</p>
+        </div>
+    </div>
+
+    <div class="container hidden" id="messagePage">
+        <div class="glass-card message-card">
+            <div id="spotifyContainer" style="display: none; margin-bottom: 20px; transition: opacity 1s ease;">
+                <iframe id="spotifyPlayer" style="border-radius:12px" src="" width="100%" height="80" frameBorder="0"
+                    allowfullscreen=""
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy"></iframe>
+            </div>
+            <div id="typewriterText" class="sinhala-text"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
